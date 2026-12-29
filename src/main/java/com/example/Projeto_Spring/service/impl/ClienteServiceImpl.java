@@ -52,8 +52,15 @@ public class ClienteServiceImpl implements ClienteService {
     public void atualizar(Long id, Cliente cliente) {
 
         Optional<Cliente> clienteBd = clienteRepository.findById(id);
+
         if (clienteBd.isPresent()) {
-            salvarClienteComCep(cliente);
+
+            Cliente clienteAtualizado = clienteBd.get();
+
+            clienteAtualizado.setNome(cliente.getNome());
+            clienteAtualizado.setCpf(cliente.getCpf());
+
+            salvarClienteComCep(clienteAtualizado);
         }
     }
     @Override
