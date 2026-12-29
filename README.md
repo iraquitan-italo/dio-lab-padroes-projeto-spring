@@ -58,7 +58,7 @@ src/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/dio-lab-padroes-projeto-spring.git
+git clone https://github.com/iraquitan-italo/dio-lab-padroes-projeto-spring.git
 ```
 
 ### 2. Entre na pasta
